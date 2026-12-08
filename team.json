@@ -45,6 +45,12 @@
       "role": "",
       "photo": "",
       "alumni": true
+    },
+    {
+      "name": "Jakub Talacko",
+      "school": "SSPŠ",
+      "role": "",
+      "photo": "assets/team/jakub-talacko-mxewtsdd.jpg"
     }
   ]
 }
