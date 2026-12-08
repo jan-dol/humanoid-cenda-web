@@ -13,6 +13,18 @@
       "photo": "assets/team/vitousek.jpg"
     },
     {
+      "name": "Jakub Talacko",
+      "school": "SSPŠ",
+      "role": "",
+      "photo": "assets/team/jakub-talacko-mxewtsdd.jpg"
+    },
+    {
+      "name": "Joel Zamoff",
+      "school": "SSPŠ",
+      "role": "",
+      "photo": ""
+    },
+    {
       "name": "Šimon Kubec",
       "school": "SSPŠ",
       "role": "",
@@ -47,13 +59,7 @@
       "alumni": true
     },
     {
-      "name": "Jakub Talacko",
-      "school": "SSPŠ",
-      "role": "",
-      "photo": "assets/team/jakub-talacko-mxewtsdd.jpg"
-    },
-    {
-      "name": "Joel Zamoff",
+      "name": "Leo",
       "school": "SSPŠ",
       "role": "",
       "photo": ""
