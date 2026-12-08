@@ -19,20 +19,6 @@
       "photo": ""
     },
     {
-      "name": "Jan Beneš",
-      "school": "SPŠSE České Budějovice",
-      "role": "",
-      "photo": "",
-      "alumni": true
-    },
-    {
-      "name": "Jakub Kohoutek",
-      "school": "SSPŠ",
-      "role": "",
-      "photo": "",
-      "alumni": true
-    },
-    {
       "name": "Anna Bučinská",
       "school": "ČVUT FEL",
       "role": "",
@@ -42,6 +28,20 @@
     {
       "name": "Mario Durakovic",
       "school": "",
+      "role": "",
+      "photo": "",
+      "alumni": true
+    },
+    {
+      "name": "Jan Beneš",
+      "school": "SPŠSE České Budějovice",
+      "role": "",
+      "photo": "",
+      "alumni": true
+    },
+    {
+      "name": "Jakub Kohoutek",
+      "school": "SSPŠ",
       "role": "",
       "photo": "",
       "alumni": true
